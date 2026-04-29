@@ -1,0 +1,122 @@
+.modal-content {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    padding: 32px;
+    height: 100%;
+    overflow-y: auto;
+}
+
+.hero {
+    background: linear-gradient(135deg, #00bfa5, #1de9b6);
+    color: white;
+    padding: 28px;
+    border-radius: 12px;
+    margin-bottom: 8px;
+    box-shadow: 0 2px 12px rgba(0, 191, 165, 0.2);
+}
+
+.hero h1 {
+    margin: 0 0 12px 0;
+    font-size: 32px;
+    font-weight: 600;
+}
+
+.hero p {
+    margin: 0;
+    opacity: 0.95;
+    font-size: 16px;
+}
+
+.card {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+    border-left: 5px solid #00bfa5;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0,0,0,0.12);
+}
+
+.card h3 {
+    margin: 0 0 12px 0;
+    color: #075E54;
+    font-size: 18px;
+    font-weight: 600;
+}
+
+.card p {
+    margin: 0;
+    color: #444;
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+.highlight {
+    background: linear-gradient(135deg, #e3f2fd, #f1f8e9);
+    border-left-color: #1976d2;
+}
+
+.highlight h3 {
+    color: #1565c0;
+}
+
+.tasks-section {
+    margin-top: 8px;
+    padding: 20px;
+    background: linear-gradient(135deg, #fff8e1, #fffde7);
+    border-radius: 10px;
+    border-left: 5px solid #ffc107;
+    box-shadow: 0 2px 8px rgba(255, 193, 7, 0.15);
+}
+
+.tasks-section h3 {
+    margin: 0 0 12px 0;
+    color: #f57f17;
+    font-size: 16px;
+    font-weight: 600;
+}
+
+.task-item {
+    padding: 12px 0;
+    border-bottom: 1px solid #ffe082;
+    transition: padding 0.2s ease;
+}
+
+.task-item:hover {
+    padding-left: 8px;
+}
+
+.task-item:last-child {
+    border-bottom: none;
+}
+
+.task-item h4 {
+    margin: 0;
+    color: #856404;
+    font-size: 15px;
+    font-weight: 500;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .hero {
+        padding: 20px;
+    }
+
+    .hero h1 {
+        font-size: 26px;
+    }
+
+    .card {
+        padding: 16px;
+    }
+
+    .card h3 {
+        font-size: 16px;
+    }
+}

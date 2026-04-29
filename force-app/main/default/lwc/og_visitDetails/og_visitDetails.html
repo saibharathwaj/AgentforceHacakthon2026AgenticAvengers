@@ -1,0 +1,57 @@
+<!--
+  @description       : 
+  @author            : Sai Bharathwaj S
+  @group             : 
+  @last modified on  : 04-27-2026
+  @last modified by  : Sai Bharathwaj S
+-->
+<template>
+    
+    <div class="modal-content" if:true={visitDetails}>
+        <lightning-button label="Back" onclick={handleBack} ></lightning-button>
+
+        <div class="hero">
+            <h1>{visitDetails.Name}</h1>
+            <p>📅 {visitDetails.Visit__r.Visit_Date__c}</p>
+        </div>
+
+        <div class="card">
+            <h3>📝 Notes</h3>
+            <p>{visitDetails.Notes__c}</p>
+        </div>
+
+        <div class="card">
+            <h3>💰 Expense</h3>
+            <p>₹{dblExpenseAmount}</p>
+        </div>
+
+        <div class="card highlight">
+            <h3>🤖 AI Summary</h3>
+            <p>{aiSummary}</p>
+        </div>
+
+        <template if:true={lstTasks}>
+            <div class="tasks-section">
+            <h3>✓ Action Items</h3>
+            <template for:each={lstTasks} for:item="task">
+                <div key={task.Id} class="task-item">
+                    <h4>{task.Subject}</h4>
+                    <p>{task.Description}</p>
+                </div>
+            </template>
+            <!--<div class="task-item">
+                <h4>Follow Up on next week</h4>
+            </div>
+            <div class="task-item">
+                <h4>Forward New brochure to client</h4>
+            </div>-->
+        </div>
+        </template>
+        
+
+        
+    </div>
+    <div class="modal-content">
+    <c-og_voicetotext record-id={visitDetailsId}></c-og_voicetotext>
+    </div>
+</template>
